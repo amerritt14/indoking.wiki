@@ -7,8 +7,8 @@ For now, it is limited to a pre-defined set of products with logo's already adde
 
 ## Usage
 The interactor usages are:
-`Api::Printful::Products.perform`
-`Api::Printful::Product.perform(:id)`
+* `Api::Printful::Products.perform`
+* `Api::Printful::Product.perform(:id)`
 ### Api::Printful::Products
 `Api::Printful::Products.perform` will retrieve a list of all products currently offered. 
 ### Api::Printful::Product#id
