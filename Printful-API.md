@@ -3,6 +3,7 @@ The Printful API documentation can be found [here](https://www.printful.com/docs
 
 ## Description
 Interactors exist for retrieving product information from the Printful store. In the future, I will also want to set up the ability to retrieve ALL products from the catalog, and put the logo on them and generate the mockups for them on the fly as the user is ordering.
+
 For now, it is limited to a pre-defined set of products with logo's already added.
 
 ## Usage
@@ -18,4 +19,5 @@ For example: (These are examples only)
 * variant 1 => `{color: white, size: xs}`
 * variant 2 => `{color: white, size: s}`
 * variant 10 => `{color: cyan, size: m}`
+
 In addition to a variant number, every product will have files attached to them. These files represent the branding to be applied to the product, and the mockup of the product with the branding attached. There can be multiple mockups, for instance shirts could have a front, back, and sleeve branding.
